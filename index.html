@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Registre o que você fez no dia, mesmo sem internet.">
+  <meta name="theme-color" content="#1f4e5f">
+  <title>Diário de Bordo</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Diário de Bordo</h1>
+    <button type="button" id="btn-instalar" hidden>Instalar app</button>
+  </header>
+
+  <main>
+    <form id="form-entrada">
+      <h2>Nova entrada</h2>
+
+      <label for="titulo">Título</label>
+      <input type="text" id="titulo" maxlength="80" required>
+
+      <label for="data">Data</label>
+      <input type="date" id="data" required>
+
+      <label for="descricao">Descrição</label>
+      <textarea id="descricao" rows="4" required></textarea>
+
+      <button type="submit">Salvar</button>
+    </form>
+
+    <section>
+      <h2>Minhas entradas</h2>
+      <p id="aviso-vazio">Nada anotado ainda. Que tal começar pelo dia de hoje?</p>
+      <ul id="lista"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
